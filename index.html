@@ -194,6 +194,47 @@
   }
   .honest li b{font-weight:600;color:#fff}
 
+  /* ---------- contact ---------- */
+  .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--gold);color:#0a0a0b;text-decoration:none;
+    font-weight:600;font-size:15.5px;line-height:1;
+    padding:14px 24px;border-radius:999px;
+    box-shadow:0 10px 24px rgba(211,174,99,.18);
+    transition:background .2s ease;
+  }
+  .btn:hover{background:#e2c078}
+  .btn-ghost{
+    background:transparent;color:var(--gold);
+    border:1px solid var(--line);box-shadow:none;
+  }
+  .btn-ghost:hover{background:rgba(211,174,99,.08)}
+  .contact{
+    margin-top:56px;
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:
+      radial-gradient(90% 130% at 100% 0%, rgba(211,174,99,.10), transparent 62%),
+      var(--panel);
+    padding:32px 22px;text-align:center;
+  }
+  .contact .cline{
+    font-family:"Noto Naskh Arabic",serif;font-weight:700;
+    font-size:clamp(1.35rem,4.6vw,1.9rem);margin:0 0 20px;
+  }
+  .cgrid{
+    display:grid;gap:12px;margin:0 auto 22px;max-width:640px;grid-template-columns:1fr;
+  }
+  @media (min-width:640px){ .cgrid{grid-template-columns:1fr 1fr} }
+  .citem{
+    display:flex;flex-direction:column;gap:3px;text-decoration:none;
+    border:1px solid var(--line-soft);border-radius:12px;padding:13px 16px;
+    background:rgba(255,255,255,.02);transition:border-color .2s ease;
+  }
+  .citem span{font-size:12px;color:var(--muted)}
+  .citem b{font-size:16px;font-weight:500;color:var(--text);letter-spacing:.01em;font-family:"Noto Sans Arabic",sans-serif}
+  .citem:hover{border-color:var(--line)}
+
   /* ---------- footer ---------- */
   footer{margin-top:64px;border-top:1px solid var(--line-soft);padding:26px 0 46px}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;justify-content:space-between}
@@ -230,6 +271,10 @@
         <li>صفحة واحدة لكل مطعم</li>
         <li>أول شاشة فيها كل حاجة</li>
       </ul>
+      <div class="hero-cta">
+        <a class="btn" href="https://wa.me/201233301436" target="_blank" rel="noopener">كلمني على واتساب</a>
+        <a class="btn btn-ghost" href="#contact">الإيميل والرقم</a>
+      </div>
     </div>
   </section>
 
@@ -336,6 +381,19 @@
           <li><b>مفيش أسعار لشغلي على الصفحة.</b> السعر بيتكلم فيه مع صاحب المطعم، على حسب اللي محتاجه.</li>
           <li><b>مفيش أرقام ولا شهادات عملاء.</b> مش موجودة لأنها لسه محصلتش.</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <p class="cline">لو عايز صفحة لمطعمك، كلمني</p>
+        <div class="cgrid">
+          <a class="citem" href="tel:+201233301436"><span>تليفون</span><b dir="ltr">01233301436</b></a>
+          <a class="citem" href="mailto:youssefomar3030@gmail.com"><span>إيميل</span><b dir="ltr">youssefomar3030@gmail.com</b></a>
+        </div>
+        <a class="btn" href="https://wa.me/201233301436" target="_blank" rel="noopener">كلمني على واتساب</a>
       </div>
     </div>
   </section>
